@@ -1,0 +1,31 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base{
+    :root{
+        --primary-color:rgb(163, 231, 163);
+    }
+}
+
+@layer components{
+    .btn{
+        @apply px-8 py-2 rounded-md text-white font-medium overflow-hidden ;
+    }
+    .btn-primary{
+        @apply bg-[var(--primary-color)] border-transparent relative before:transition-all before:duration-300 before:ease-in-out before:content-[""] before:left-4 before:top-0 before:w-0 before:h-full before:bg-[var(--primary-color)] before:hover:w-full;
+    }
+    
+    .card3{
+background-color:rgb(57, 56, 56) ;
+
+    }
+    .card4{
+        background-color:rgb(224, 224, 225);
+    }
+   .card7{
+    background-color:rgb(57, 56, 56) ;
+
+   }
+}
+
